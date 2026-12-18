@@ -1,0 +1,29 @@
+# This is the only file you need to edit to update your site.
+# Lines that start with # are notes to you. They never show on the site.
+
+# ---- Settings (set these once) ----
+name: Justin's Plex
+requests: https://YOUR-SERVER.YOUR-TAILNET.ts.net
+plex: https://app.plex.tv
+contact: Message Justin directly if something isn't working.
+
+# ---- Status ----
+# status can be: ok, slow, maintenance or down
+# note is the line people see under the status.
+status: ok
+note: Everything is running normally.
+
+# ---- News ----
+# Newest post goes at the top. Start each post with a line like:
+# == 18 Dec 2026 | Your title
+# Then write the post underneath. Leave an empty line between paragraphs.
+# Web addresses starting with https:// become links by themselves.
+# The two posts below are examples. Change or delete them.
+
+== 18 Dec 2026 | You can now request movies and shows
+Tap "Request a movie or show" at the top of this page and sign in with the same Plex account you use to watch.
+
+Search for what you want and press Request. You'll find it in Plex once it's ready, usually within a day.
+
+== 10 Dec 2026 | Planned downtime this Sunday
+The server will be off on Sunday from 9 am to about 11 am while I install a new hard drive. Downloads you've already started in the Plex app will keep working.
